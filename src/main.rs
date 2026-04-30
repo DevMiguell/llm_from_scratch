@@ -1,5 +1,6 @@
 mod lecture_1;
 mod lecture_2;
+mod lecture_3;
 
 use std::{env, process};
 
@@ -9,6 +10,7 @@ fn main() {
     match lecture.as_deref() {
         Some("1") | Some("lecture_1") | Some("l1") => lecture_1::run(),
         Some("2") | Some("lecture_2") | Some("l2") => lecture_2::run(),
+        Some("3") | Some("lecture_3") | Some("l3") => lecture_3::run(),
         _ => {
             eprintln!("Escolha uma lecture:");
             eprintln!("  cargo run 1");
