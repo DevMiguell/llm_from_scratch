@@ -5,6 +5,8 @@ mod lecture_4;
 mod lecture_5;
 mod lecture_6;
 mod lecture_7;
+mod lecture_8;
+mod lecture_9;
 
 use std::{env, process};
 
@@ -19,6 +21,8 @@ fn main() {
         Some("5") | Some("lecture_5") | Some("l5") => lecture_5::run(),
         Some("6") | Some("lecture_6") | Some("l6") => lecture_6::run(),
         Some("7") | Some("lecture_7") | Some("l7") => lecture_7::run(),
+        Some("8") | Some("lecture_8") | Some("l8") => lecture_8::run(),
+        Some("9") | Some("lecture_9") | Some("l9") => lecture_9::run(),
         _ => {
             eprintln!("Escolha uma lecture:");
             eprintln!("  cargo run 1");
